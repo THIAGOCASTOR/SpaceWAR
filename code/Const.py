@@ -1,0 +1,11 @@
+# C
+C_WHITE = (255, 255, 255)
+C_BLACK = (0, 0, 0)
+C_RED = (255, 0, 0)
+C_GREEN = (0, 255, 0)
+C_BLUE = (0, 0, 255)
+C_YELLOW = (255, 255, 0)
+
+# W
+WIN_WIDTH = 540
+WIN_HEIGHT = 960
