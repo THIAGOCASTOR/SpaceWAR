@@ -1,6 +1,6 @@
 import pygame
 from code.Entity import Entity
-from code.Const import WIN_WIDTH, WIN_HEIGHT, ENTITY_SPEED, PLAYER_SIZE, PLAYER_SHOT_DELAY
+from code.Const import WIN_WIDTH, WIN_HEIGHT, ENTITY_SPEED, PLAYER_SIZE, PLAYER_SHOT_DELAY, SFX_VOLUME
 from code.PlayerShot import PlayerShot
 
 
@@ -8,7 +8,6 @@ class Player(Entity):
 
     def __init__(self, name: str, position: tuple):
         super().__init__(name, position)
-
         self.surf = pygame.transform.scale(
             self.surf, PLAYER_SIZE
         )
@@ -16,6 +15,12 @@ class Player(Entity):
             centerx=position[0], centery=position[1]
         )
         self.last_shot = -PLAYER_SHOT_DELAY
+        self.shot_sound = pygame.mixer.Sound(
+            './asset/PlayerShot.wav'
+        )
+        self.shot_sound.set_volume(
+            SFX_VOLUME['PlayerShot']
+        )
 
     def move(self):
         pressed_key = pygame.key.get_pressed()
@@ -45,7 +50,7 @@ class Player(Entity):
 
             if current_time - self.last_shot >= PLAYER_SHOT_DELAY:
                 self.last_shot = current_time
-
+                self.shot_sound.play()
                 return PlayerShot(
                     f'{self.name}Shot',
                     self.rect.midtop
