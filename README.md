@@ -14,8 +14,11 @@
     <img src="https://img.shields.io/badge/POO-Arquitetura-6379FA?style=flat-square" alt="Programação Orientada a Objetos" />
     <img src="https://img.shields.io/badge/Plataforma-Windows-0078D4?style=flat-square" alt="Windows" />
   </p>
+  <p><img src="https://img.shields.io/badge/cx__Freeze-Windows%20Build-555555?style=flat-square" alt="cx_Freeze" /> <img src="https://img.shields.io/badge/Release-v1.0.0-238636?style=flat-square" alt="Release v1.0.0" /></p>
   <p>Desenvolvido por <strong>Thiago Castor</strong></p>
   <p>
+    <a href="#gameplay">Gameplay</a> •
+    <a href="#galeria-de-capturas">Galeria</a> •
     <a href="#sobre-o-projeto">Sobre</a> •
     <a href="#como-jogar">Como jogar</a> •
     <a href="#fases">Fases</a> •
@@ -24,6 +27,78 @@
     <a href="#arquitetura">Arquitetura</a>
   </p>
 </div>
+
+<p align="center">
+  <a href="https://github.com/THIAGOCASTOR/SpaceWAR/releases/download/v1.0.0/SpaceWAR-Windows-x64.zip">
+    <img src="https://img.shields.io/badge/DOWNLOAD-SPACEWAR-238636?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Baixar SpaceWAR para Windows" height="42" />
+  </a>
+</p>
+<p align="center"><strong>Windows x64 · v1.0.0 · 47,6 MB</strong><br />Não requer instalação do Python. · <a href="https://github.com/THIAGOCASTOR/SpaceWAR/releases/tag/v1.0.0">Ver Release</a></p>
+
+---
+
+## Gameplay
+
+<div align="center">
+  <img src="docs/screenshots/Gameplay.gif" alt="Combate real do SpaceWAR em movimento no Level 1" width="240" />
+  <p><em>Demonstração real da jogabilidade — Deep Space.</em></p>
+</div>
+
+## Galeria de capturas
+
+### As três fases em ação
+
+<table>
+  <tr>
+    <td align="center"><strong>01 · Deep Space</strong></td>
+    <td align="center"><strong>02 · Asteroid Field</strong></td>
+    <td align="center"><strong>03 · Final Frontier</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/Level1.webp" alt="Combate na fase Deep Space" width="240" /></td>
+    <td align="center"><img src="docs/screenshots/Level2.webp" alt="Combate na fase Asteroid Field" width="240" /></td>
+    <td align="center"><img src="docs/screenshots/Level3.webp" alt="Combate na fase Final Frontier" width="240" /></td>
+  </tr>
+  <tr>
+    <td align="center">60 segundos · Fácil</td>
+    <td align="center">90 segundos · Intermediária</td>
+    <td align="center">120 segundos · Difícil</td>
+  </tr>
+</table>
+
+### Interface e ranking
+
+<table>
+  <tr>
+    <td align="center"><strong>Menu principal</strong></td>
+    <td align="center"><strong>Controles</strong></td>
+    <td align="center"><strong>Ranking Top 10</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/Menu.webp" alt="Menu principal com as quatro opções" width="240" /></td>
+    <td align="center"><img src="docs/screenshots/Controls.webp" alt="Tela de controles do teclado" width="240" /></td>
+    <td align="center"><img src="docs/screenshots/Score.webp" alt="Ranking local de pontuações" width="240" /></td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Ver também as telas de vitória, derrota e registro de pontuação</strong></summary>
+<br />
+<table>
+  <tr>
+    <td align="center"><strong>Victory</strong></td>
+    <td align="center"><strong>Game Over</strong></td>
+    <td align="center"><strong>Save Score</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/Victory.webp" alt="Tela de vitória" width="240" /></td>
+    <td align="center"><img src="docs/screenshots/GameOver.webp" alt="Tela de derrota" width="240" /></td>
+    <td align="center"><img src="docs/screenshots/SaveScore.webp" alt="Cadastro de pontuação" width="240" /></td>
+  </tr>
+</table>
+</details>
+
+> Todas as capturas são do próprio SpaceWAR. Algumas foram realizadas durante testes de desenvolvimento.
 
 ---
 
@@ -110,13 +185,13 @@ A nave começa cada fase com **100 pontos de vida**, enquanto a pontuação conq
 
 A campanha completa foi projetada para três fases, cada uma com identidade visual, música e intensidade de combate próprias.
 
-| Fase | Cenário | Dificuldade | Tempo planejado |
+| Fase | Cenário | Dificuldade | Duração |
 | :---: | :--- | :--- | :---: |
 | **01** | 🌌 DEEP SPACE — espaço profundo, estrelas e nebulosas | Fácil | 60 s |
 | **02** | 🪨 ASTEROID FIELD — campo de asteroides e planetas em tons violetas | Intermediária | 90 s |
 | **03** | 🔥 FINAL FRONTIER — região espacial de planetas e nebulosas flamejantes | Difícil | 120 s |
 
-**Duração prevista da campanha:** 4 minutos e 30 segundos de combate, sem contar as introduções e telas de resultado.
+**Duração da campanha:** 4 minutos e 30 segundos de combate, sem contar as introduções e telas de resultado.
 
 Os inimigos surgem em posições horizontais aleatórias. O intervalo de aparecimento diminui de 1,8 s na primeira fase para 1,4 s na segunda e 1,0 s na terceira, e os tipos mais resistentes se tornam mais frequentes.
 
@@ -140,7 +215,18 @@ Os dados são armazenados localmente no arquivo `SpaceWAR.db`. O ranking apresen
 
 ## Como executar
 
-### Pré-requisitos
+### Jogar pelo executável (recomendado)
+
+1. Baixe [SpaceWAR-Windows-x64.zip](https://github.com/THIAGOCASTOR/SpaceWAR/releases/download/v1.0.0/SpaceWAR-Windows-x64.zip).
+2. Extraia **todos** os arquivos do ZIP para uma pasta com permissão de escrita.
+3. Abra `SpaceWAR.exe` dentro da pasta extraída.
+4. Selecione **NEW GAME** e comece a jogar!
+
+Não é necessário instalar Python, Pygame ou PyCharm. Mantenha o executável junto das pastas e bibliotecas incluídas na distribuição. O ranking é criado localmente pelo jogo. A versão foi testada em outro computador Windows sem Python instalado.
+
+[Consultar a Release v1.0.0](https://github.com/THIAGOCASTOR/SpaceWAR/releases/tag/v1.0.0)
+
+### Pré-requisitos para executar pelo código-fonte
 
 - Python instalado. O ambiente de desenvolvimento do projeto utiliza **Python 3.14.3**.
 - Pygame Community Edition (**pygame-ce 2.5.8**).
@@ -164,7 +250,7 @@ Se a cópia recebida já contiver uma pasta `.venv` criada em outro computador, 
 
 **3. Instale as dependências.**
 
-Utilize o arquivo `requirements.txt` para instalar todas as dependências necessárias para executar o SpaceWAR:
+Utilize o arquivo `requirements.txt` para instalar todas as dependências necessárias:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -186,25 +272,6 @@ A execução deve ser feita a partir da pasta raiz do projeto, pois as imagens, 
 4. Abra `main.py` e selecione **Run 'main'**.
 5. Se necessário, confira se o **Working directory** (diretório de trabalho) da configuração de execução aponta para a raiz do SpaceWAR.
 
-### Configuração da campanha completa
-
-> [!IMPORTANT]
-> O ZIP de desenvolvimento fornecido contém uma configuração temporária de testes em `code/Const.py`: somente `Level1`, com duração de 2 segundos. Para jogar a campanha completa conforme o planejamento, ajuste estas constantes antes de iniciar o jogo:
-
-```python
-LEVEL_LIST = ('Level1', 'Level2', 'Level3')
-
-LEVEL_TIME = {
-    'Level1': 60,
-    'Level2': 90,
-    'Level3': 120
-}
-```
-
-### Executável para Windows
-
-A distribuição do jogo em formato `.exe` está prevista para uma etapa posterior, utilizando **cx_Freeze**. Neste momento, a forma de execução documentada é pelo código-fonte; o executável ainda não faz parte do pacote analisado.
-
 ## Tecnologias
 
 | Tecnologia | Aplicação no SpaceWAR |
@@ -216,6 +283,7 @@ A distribuição do jogo em formato `.exe` está prevista para uma etapa posteri
 | **[PyCharm](https://www.jetbrains.com/pycharm/)** | IDE — Integrated Development Environment (ambiente de desenvolvimento integrado). |
 | **[Git](https://git-scm.com/)** | Controle de versão e histórico de desenvolvimento do código. |
 | **[GitHub](https://github.com/)** | Hospedagem e apresentação do projeto como portfólio. |
+| **[cx_Freeze](https://cx-freeze.readthedocs.io/)** | Empacotamento do jogo para distribuição como executável Windows. |
 
 ## Arquitetura
 
@@ -263,6 +331,7 @@ SpaceWAR/
 ├── asset/
 │   ├── fonts/
 │   │   └── SpaceFont.ttf
+│   ├── Icon.png / Icon.ico
 │   ├── MenuBg.png
 │   ├── Player1.png
 │   ├── Player1Shot.png
@@ -290,14 +359,18 @@ SpaceWAR/
 │   ├── PlayerShot.py
 │   ├── Result.py
 │   └── Score.py
+├── docs/
+│   └── screenshots/
+│       ├── Gameplay.gif
+│       └── capturas das telas (.webp)
 ├── .gitignore
 ├── main.py
+├── Setup.py
 ├── requirements.txt
-├── SpaceWAR.db
 └── README.md
 ```
 
-A estrutura acima destaca os principais arquivos. O banco de dados também pode ser criado automaticamente pelo jogo quando as operações de ranking forem utilizadas.
+A estrutura acima destaca os principais arquivos. O arquivo local `SpaceWAR.db` é criado automaticamente quando necessário e não faz parte do código-fonte versionado.
 
 ## Detalhes técnicos
 
