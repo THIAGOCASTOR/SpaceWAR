@@ -183,3 +183,11 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+# cx_Freeze - Generated files
+/build/
+/dist/
+/*.dll
+/*.exe
+/frozen_application_license.txt
+/share/licenses/vc_redist/
